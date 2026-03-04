@@ -9,7 +9,7 @@ pip install -r requirements.txt
 Then start the FastHTML app:
 
 ```bash
-python3 fasthtml_app.py
+python3 main.py
 ```
 
 The FastHTML version of the site mirrors the Astro homepage at `/`, including the interactive guide, implemented as a server-rendered view instead of a React component.
